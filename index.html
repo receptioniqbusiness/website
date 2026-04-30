@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Placeholder Studio — Insane Web Creation</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="hero"><nav><div class="logo">◉ Placeholder Studio</div><button class="ghost">Sign in with Google</button></nav>
+<h1>Websites that feel <span>alive</span>.</h1><p>Inspired by top builders, engineered for conversion, motion, and story.</p></header>
+<section class="glass"><h2>Request a Quote</h2><form id="quoteForm">
+<div class="step"><label>Business Name <input name="businessName" required></label></div>
+<div class="step"><label>Color Vibe<select name="colorVibe"><option>Luxury (black/gold)</option><option>Trust (blue)</option><option>Energy (orange/red)</option><option>Eco (green)</option></select></label></div>
+<div class="step"><label>How many pages?<input type="number" name="pages" min="1" max="50" value="6"></label></div>
+<div class="step"><label>Budget (USD)<input name="budget" placeholder="5000-15000"></label></div>
+<div class="step"><label>Business Description<textarea name="businessDescription"></textarea></label></div>
+<div class="step"><label>Upload photos<input id="files" type="file" multiple accept="image/*"></label></div>
+<button>Submit Quote</button></form></section>
+<section class="glass"><h2>Admin Terminal</h2><button id="refresh">Refresh requests</button><div id="list"></div></section>
+<script src="script.js"></script></body></html>
